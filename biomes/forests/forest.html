@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Biome</title>
+    <style>
+        .title {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            margin-top: 50px;
+        }
+        .title img {
+            width: 65%;
+            border-radius: 120px;
+        }
+        .start {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            margin-top: 100px;
+            margin-bottom: 50px;
+        }
+
+        .start img {
+            width: 65%;
+            border-radius: 120px;
+        }
+        .start img:hover {
+            transform: scale(1.05);
+            transition: transform 0.5s ease;
+        }
+
+        
+        .biomesfo {
+            width: 100%;
+            height: 800px;
+            flex-direction: column;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+         
+           
+        }
+
+        .biomesfo a {
+            padding: 40px 80px;
+            font-size: 20px;
+            color: #ffff;
+            text-decoration: none;
+            border-radius: 120px;
+            transition: color 1.5s ease;
+            
+        }
+
+        .biomesfo a:hover {
+            transform: scale(1.2) ;
+            transition: all 0.8s ease;
+            border-radius: 120px;
+        }
+
+        #birch {
+            background-image: url(birchback.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-size: 100px;
+        }
+        #roofed {
+            background-image: url(roofedback.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-size: 100px;
+        }
+        #sakura {
+            background-image: url(sakuraback.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-size: 100px;
+        }
+       
+        * {
+            margin: 0px auto;
+        }
+        body {
+            background-image: url(grassbackg.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">
+        <img src="foresttit.png" alt="forest title">
+    </div>
+
+
+    <div class="start">
+        <img src="forestimg.jpg" alt="Forest Biome">
+    </div>
+    
+   
+    <div class="biomesfo">
+        <a id="birch" href="birch.html">Birch Forest</a>
+        <a id="roofed" href="roofed.html">Roofed Forest</a>
+        <a id="sakura" href="sakura.html">Sakura Forest</a>
+        
+    </div>
+
+    
+    
+</body>
+</html> 
