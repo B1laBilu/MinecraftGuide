@@ -1,0 +1,213 @@
+/* box-sizing: border-box; nao aumenta a caixa com o padding, apenas afeta o conteudo */
+/* cada vw equivale a aproximadamente 12px*/
+/* text-align: justify; justifica o texto, igual ao word*/
+/* flex: 25%; por exemplo, faz o tamanho de um div acompanhar o outro, 3 divs na mesma linha, irao seguir a linha do maior */
+/* backdrop-filter: blur(10px) + border-color: rgba(x, x, x, (transparencia)) deixa divs "transparentes", os px do blur são o quanto ficará borrado, quanto mais px mais borrado */
+
+* {
+    margin: 0px auto;
+}
+nav h6 {
+    font-family: 'Tektur', sans-serif;
+}
+header {
+    background-image: url(acessories/headerbackg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: auto;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+header img {
+    width: 400px;
+}
+header h2 {
+    font-family: 'Tektur';
+    font-size: 100px;
+    display: flex;
+    width: 100%;
+    margin-left: 150px;
+    color: rgb(49, 32, 19);
+    text-shadow: 2px 2px 9px rgba(0, 0, 0, 0.13);
+}
+
+nav {
+    background-color: rgb(34, 145, 30);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: rgb(49, 32, 19);
+    font-family: 'Tektur';
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: 700;
+}
+nav a:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+body {
+    background-image: url("acessories/animatedbackg.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* configura a caixa div chamada cabecalho */
+/* ex de borda:  border: groove 10px red; e     border: ridge 10px blue;*/
+div.cabecalho img {
+    width: 70%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    margin-top: 80px;
+    /* margin-top é a margem acima da div */
+    /* A altura da caixa deve ser definida pelo conteudo, por isso nao devemos definiar a altura dela */
+}
+
+.cabecalho {
+    background-color: rgba(0,0,0,0.4);
+    width: 65vw;
+    margin-bottom: 80px;
+    border-radius: 5vh;
+    transition: 0.4s;
+}
+.cabecalho:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+
+
+
+
+
+
+footer {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(54,95,29);
+    color: rgb(81,53,41);
+    font-family: 'Tektur', sans-serif;
+    font-size: 20px;
+}
+
+
+
+
+@media (max-width: 600px) {
+    * {
+    margin: 0px auto;
+}
+nav h6 {
+    font-family: 'Tektur', sans-serif;
+}
+header {
+    background-image: url(acessories/headerbackg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+header img {
+    width: 150px;
+    transition: 0.4s;
+}
+header img:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+header h2 {
+    font-family: 'Tektur';
+    font-size: 50px;
+    display: flex;
+    width: 100%;
+    margin-left: 30px;
+    color: rgb(49, 32, 19);
+    text-shadow: 2px 2px 9px rgba(0, 0, 0, 0.13);
+}
+
+nav {
+    background-color: rgb(34, 145, 30);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: rgb(49, 32, 19);
+    font-family: 'Tektur';
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 700;
+}
+nav a:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+body {
+    background-image: url("acessories/animatedbackg.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+   
+div.cabecalho img {
+    width: 70%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    margin-top: 80px;
+   
+}
+
+.cabecalho {
+    background-color: rgba(0,0,0,0.4);
+    width: 65vw;
+    margin-bottom: 80px;
+    border-radius: 5vh;
+    transition: 0.4s;
+}
+.cabecalho:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(54,95,29);
+    color: rgb(81,53,41);
+    font-family: 'Tektur', sans-serif;
+    font-size: 20px;
+}
+
+}

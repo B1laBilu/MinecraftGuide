@@ -1,0 +1,259 @@
+* {
+    margin: 0px auto;
+}
+* h6 {
+    font-family: 'Tektur', sans-serif;
+}
+header {
+    background-image: url(../acessories/headerbackg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: auto;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+header img {
+    width: 400px;
+}
+header h2 {
+    font-family: 'Tektur';
+    font-size: 100px;
+    display: flex;
+    width: 100%;
+    margin-left: 150px;
+    color: rgb(49, 32, 19);
+    text-shadow: 2px 2px 9px rgba(0, 0, 0, 0.13);
+}
+
+nav {
+    background-color: rgb(34, 145, 30);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: rgb(49, 32, 19);
+    font-family: 'Tektur';
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: 700;
+}
+nav a:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+body {
+    background-image: url("../acessories/grassbackg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* configura a caixa div chamada cabecalho */
+/* ex de borda:  border: groove 10px red; e     border: ridge 10px blue;*/
+div.cabecalho img {
+    width: 70%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    margin-top: 80px;
+    /* margin-top é a margem acima da div */
+    /* A altura da caixa deve ser definida pelo conteudo, por isso nao devemos definiar a altura dela */
+}
+
+div.subtitulo img {
+    width: 60%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+
+}
+
+div.overworld img {
+    width: 60%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+}
+
+div.overworld {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.youtuberstitle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.youtuberstitle img {
+    margin-top: 100px;
+    margin-bottom: 300px;
+    width: 65%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    border-radius: 120px;
+}
+
+.youtubers {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.youtubers div {
+    width: 300px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 120px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0px 0px 0px 45px;
+}
+
+.youtubers div:hover {
+    transform: scale(1.2);
+    transition: all 0.4s ease;
+    border-radius: 120px;
+}
+
+.youtubers div img {
+    width: 250px;
+    text-align: center;
+    justify-content: space-evenly;
+    display: flex;
+    border-radius: 120px;
+
+}
+
+#jvnq img {
+    width: 200px;
+    margin-right: 23px;
+    padding-left: 10px;
+}
+
+#moonkase img {
+    padding-left: 40px;
+    box-sizing: border-box;
+    margin-right: 5px;
+}
+
+#jazzghost img {
+    padding-right: 78px;
+}
+
+   
+
+.names {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+}
+
+.names img {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    border-radius: 120px;
+}
+
+
+.youtubers2 {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.youtubers2 div {
+    width: 300px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 120px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0px 0px 0px 35px;
+}
+
+.youtubers2 div:hover {
+    transform: scale(1.2);
+    transition: all 0.4s ease;
+    border-radius: 120px;
+}
+
+.youtubers2 div img {
+    width: 250px;
+    text-align: center;
+    justify-content: space-evenly;
+    display: flex;
+    border-radius: 120px;
+
+}
+
+.names2 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+
+}
+
+.names2 img {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 0px;
+    border-radius: 120px;
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(54,95,29);
+    color: rgb(81,53,41);
+    font-family: 'Tektur', sans-serif;
+    font-size: 20px;
+}
